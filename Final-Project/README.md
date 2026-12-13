@@ -26,7 +26,7 @@ Impor folder project dari Unity Hub dengan Unity **6000.2.10f1**. Buka `Assets/S
 | E dan R setelah putusan | Kembali eksplorasi atau ulangi sidang |
 | Esc dan klik kiri | Lepas kursor, lalu klik Game View untuk aktifkan kontrol |
 
-Untuk build Windows, ekstrak paket lengkap dan buka `ThroneRoom.exe`. Simpan seluruh file dan folder di dalam paket bersama executable. Isi tautan unduhan build dan tautan video yang bisa dibuka tanpa login setelah mengunggahnya.
+Unduh [ThroneRoom-Windows.zip](https://github.com/nakayesaa/ComputerGraphics/releases/download/v1.0/ThroneRoom-Windows.zip), ekstrak seluruh isinya, lalu buka `ThroneRoom.exe`. Lihat juga [halaman release The Trial Hall v1.0](https://github.com/nakayesaa/ComputerGraphics/releases/tag/v1.0).
 
 ## Sidang Pedang Kerajaan
 
