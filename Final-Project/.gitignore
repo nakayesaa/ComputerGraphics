@@ -1,0 +1,15 @@
+/Library/
+/Temp/
+/Logs/
+/Obj/
+/UserSettings/
+/.vs/
+/Build/
+/Builds/
+/Assets/_Recovery/
+/Assets/_Recovery.meta
+*.csproj
+*.sln
+*.slnx
+*.private.0
+*.blend1
